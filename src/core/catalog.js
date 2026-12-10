@@ -2159,14 +2159,6 @@ class ExtendedCatalog extends Catalog {
           phoneme: getStringProp(el, "Phoneme"),
         };
 
-        let alt = el.has("Alt") ? el.get("Alt") : null;
-        if (typeof alt !== "string") {
-          alt = el.has("ActualText") ? el.get("ActualText") : null;
-        }
-        if (typeof alt === "string") {
-          treeElement.alt = this.convertString(alt, "Alt");
-        }
-
         return treeElement;
       }
 
@@ -2255,14 +2247,6 @@ class ExtendedCatalog extends Catalog {
           phoneticAlphabet: getStringProp(el, "PhoneticAlphabet"),
           phoneme: getStringProp(el, "Phoneme"),
         };
-
-        let alt = el.has("Alt") ? el.get("Alt") : null;
-        if (typeof alt !== "string") {
-          alt = el.has("ActualText") ? el.get("ActualText") : null;
-        }
-        if (typeof alt === "string") {
-          treeElement.alt = this.convertString(alt, "Alt");
-        }
 
         return treeElement;
       }
